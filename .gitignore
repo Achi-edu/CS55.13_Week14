@@ -1,1 +1,6 @@
-node_modules/n.next/n.DS_Storen*.logn.envn.env.localn
+node_modules/
+.next/
+.DS_Store
+*.log
+.env
+.env.local
